@@ -1,0 +1,7 @@
+Entity,Value,Synonyms
+job_role,Software Engineer,"developer, programmer, coder"
+job_role,Data Scientist,"AI engineer, ML engineer"
+job_role,Business Analyst,"analyst, BA"
+job_role,Sales Executive,"sales manager, sales rep"
+job_role,HR Manager,"human resources manager, HR lead"
+job_role,Network Engineer,"network admin, network specialist"

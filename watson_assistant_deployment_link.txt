@@ -1,0 +1,1 @@
+https://web-chat.global.assistant.watson.appdomain.cloud/preview.html?backgroundImageURL=https%3A%2F%2Fau-syd.assistant.watson.cloud.ibm.com%2Fpublic%2Fimages%2Fupx-39002a2f-5c71-41ae-9958-a785dd2545c1%3A%3A7574967c-55fb-495c-ac09-49bd7aed69a6&integrationID=ecae46e9-6df5-4747-bfa8-eca11c9723f2&region=au-syd&serviceInstanceID=39002a2f-5c71-41ae-9958-a785dd2545c1
